@@ -1,0 +1,18 @@
+# MATLAB 自动保存的临时文件
+*.asv
+*.m~
+*.autosave
+
+# 脚本运行的临时产物
+demo_tmp/
+temp/
+*.mat
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
